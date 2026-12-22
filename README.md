@@ -7,7 +7,7 @@
 [![Database](https://img.shields.io/badge/SQLAlchemy-Async_ORM-red.svg)]()
 [![Grounding](https://img.shields.io/badge/Grounding_Gate-Live_Web_+_RAG-indigo.svg)]()
 
-> **🚀 LIVE APPLICATION URL:**  
+> **🚀 LIVE APPLICATION URL:**  *
 > **[https://27vedantkumar.github.io/EDUPATH-AI/](https://27vedantkumar.github.io/EDUPATH-AI/)**  
 > *(Click above or open via the repository's "Deployments" section on the right sidebar)*
 >
